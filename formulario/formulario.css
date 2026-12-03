@@ -33,9 +33,9 @@ input, textarea{
 }
 
 input:hover, textarea:hover, input:focus, textarea:focus{
-    box-shadow: 5px 0px 9px #cfb27483;
+    box-shadow: 5px 0px 9px rgba(255, 139, 149, 0.73);
     background-color: rgb(241, 241, 241);
-    color: rgb(177, 153, 88);
+    color: rgb(255, 122, 133);
     font-weight: bold;
 }
 
@@ -46,7 +46,7 @@ input:hover, textarea:hover, input:focus, textarea:focus{
     font-weight: bold;
     border-radius: 5px;
     border: 1px solid;
-    color: rgb(155, 133, 74);
+    color: rgb(255, 122, 133);
 }
 
 .rodape{
