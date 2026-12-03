@@ -18,7 +18,7 @@ main{
 }
 
 #p{
-    background-color: #5bc56d;
+    background-color: rgb(43, 22, 119);;
 }
 
 .conteudo{
@@ -38,7 +38,7 @@ main{
     padding: 15px;
     margin: 15px 10px 25px 10px;
     border-radius: 5px;
-    color: #54bb66;
+    color: rgb(43, 22, 119);;
 }
 
 .rodape{
@@ -71,8 +71,7 @@ h1{
 }
 
 ::selection {
-    color: #ffffff;
-    background:#5fc771;
+    color: rgb(43, 22, 119);
 }
 
 ::-moz-selection {
