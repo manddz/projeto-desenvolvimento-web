@@ -246,11 +246,9 @@ h3{
 }
 
 ::selection {
-    background-color: rgb(60, 60, 60);
-    color: rgb(220, 220, 220);
+    color: rgb(223, 223, 223);
 }
 
 ::-moz-selection {
-    background-color: rgb(60, 60, 60);
-    color: rgb(220, 220, 220);
+    color: rgb(223, 223, 223);
 }
