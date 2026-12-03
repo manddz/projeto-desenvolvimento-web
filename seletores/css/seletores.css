@@ -15,7 +15,7 @@ div {
 .a, .b, .agrupamento {
     background-color: rgb(255, 139, 149);
     color: rgb(145, 106, 61);
-    border: 2px solid rgb(185, 157, 121);
+    border: 2px solid rgb(255, 124, 135);
     margin: 20px;
     padding: 10px;
     transition: background-color 0.3s, color 0.3s; 
