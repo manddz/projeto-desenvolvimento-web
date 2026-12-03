@@ -42,7 +42,7 @@ main{
 }
 
 .rodape{
-    color: rgb(127, 197, 121);
+    color: rgb(43, 22, 119);
     font-size: 12px;
     text-align: center;
 }
@@ -62,7 +62,7 @@ body{
 
 h1{
     color: #ffffff;
-    background:#5fc771;
+    background:rgb(43, 22, 119);
     text-align: center;
 }
 
