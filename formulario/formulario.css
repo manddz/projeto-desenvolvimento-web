@@ -1,6 +1,6 @@
 body{
     font-family: Arial, Helvetica, sans-serif;
-    background-image: linear-gradient(to right, #41c569, #d5ffbc);
+    background-image: linear-gradient(to right, rgba(255, 139, 149, 0.62), rgba(255, 255, 255, 0.57));
     margin: 0 auto;
 }
 
