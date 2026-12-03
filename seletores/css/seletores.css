@@ -5,16 +5,15 @@ div {
 }
 
 .rodape {
-    color: rgb(255, 255, 255);
+    color:  rgb(255, 139, 149);
     font-size: 15px;
     text-align: center;
-    background-color: rgb(255, 139, 149);
     font-family: sans-serif;
 }
 
 .a, .b, .agrupamento {
     background-color: rgb(255, 139, 149);
-    color: rgb(145, 106, 61);
+    color: rgb(255, 255, 255);
     border: 2px solid rgb(255, 124, 135);
     margin: 20px;
     padding: 10px;
