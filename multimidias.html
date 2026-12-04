@@ -64,22 +64,23 @@
     <h3 id="imagem">Tag de imagem</h3>
 
     <p>A tag &lt;picture&gt; é um elemento de imagem responsiva que permite oferecer diferentes versões de um arquivo gráfico com base em condições específicas, como a largura da tela ou a densidade de pixels. Ao utilizar tags &lt;source&gt; internas com o atributo media, o desenvolvedor pode definir pontos de interrupção para trocar automaticamente a imagem exibida, garantindo que o usuário visualize a versão mais adequada para o seu dispositivo, seja um smartphone ou um monitor de alta resolução. Veja um exemplo abaixo:</p>
-
+   
     <picture>
         <source
           media="(max-width: 500px)"
-          srcset="Img/Imagens-nao-Proprias/Multimidias/bike_110.jpg">
+          srcset="imagens/imagens-nao-proprias/multimidias/bike_110.jpg">
         <source
           media="(max-width: 700px)"
-          srcset="Img/Imagens-nao-Proprias/Multimidias/bike_320.jpg">
+          srcset="imagens/imagens-nao-proprias/multimidias/bike_320.jpg">
         <source
           media="(max-width: 1000px)"
-          srcset="Img/Imagens-nao-Proprias/Multimidias/bike_640.jpg">
+          srcset="imagens/imagens-nao-proprias/multimidias/bike_640.jpg">
         <img
-          src="Img/Imagens-nao-Proprias/Multimidias/bike-full.jpg"
+          src="imagens/imagens-nao-proprias/multimidias/bike-full.jpg"
           alt="Bike do professor"
           class="imagem-responsiva">
     </picture>
+
 
     <p>O elemento &lt;picture&gt; funciona como um contêiner para as tags &lt;source&gt; e uma tag &lt;img&gt; obrigatória, que serve como fallback caso nenhuma das condições anteriores seja atendida ou o navegador não suporte o elemento. Cada tag &lt;source&gt; utiliza o atributo media para definir a regra de consulta (como a largura máxima da tela) e o atributo srcset para especificar o caminho da imagem correspondente, permitindo que o navegador selecione e renderize a fonte de mídia mais adequada conforme o cenário satisfaça a condição estabelecida. Exemplo:</p>
     
