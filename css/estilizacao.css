@@ -256,3 +256,10 @@ h3{
 ::-moz-selection {
     color: rgb(223, 223, 223);
 }
+
+.imagem-responsiva {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
